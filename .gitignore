@@ -1,0 +1,17 @@
+# Godot 4+ cache & local build artifacts
+.godot/
+.import/
+*.translation
+builds/
+work/
+
+# Local Windows shortcuts pointing to local Godot install
+Mo-Demo75.cmd
+Sua-Demo75-Godot.cmd
+
+# Temporary / OS files
+tmp_*
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

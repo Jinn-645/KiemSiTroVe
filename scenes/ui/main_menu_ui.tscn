@@ -1,0 +1,1792 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/journey/main_menu_ui.gd" id="1_b8bkt"]
+[ext_resource type="Texture2D" path="res://assets/ui/title_key_art.png" id="2_qegi1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/wisp/soul_wisp_sheet.png" id="3_02l8k"]
+
+[sub_resource type="Gradient" id="Gradient_oq2e2"]
+offsets = PackedFloat32Array(0, 0.55, 1)
+colors = PackedColorArray(0.03, 0.04, 0.08, 0.88, 0.03, 0.04, 0.08, 0.44, 0.03, 0.04, 0.08, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_1xem4"]
+gradient = SubResource("Gradient_oq2e2")
+width = 256
+height = 16
+fill_from = Vector2(0, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5cb75"]
+atlas = ExtResource("3_02l8k")
+region = Rect2(0, 0, 24, 28)
+
+[sub_resource type="SystemFont" id="SystemFont_ub220"]
+font_names = PackedStringArray("Palatino Linotype", "Times New Roman", "DejaVu Serif")
+font_weight = 600
+
+[sub_resource type="SystemFont" id="SystemFont_ij111"]
+font_names = PackedStringArray("Segoe UI", "Arial", "DejaVu Sans")
+font_weight = 600
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1cefk"]
+content_margin_left = 10.0
+content_margin_top = 3.0
+content_margin_right = 10.0
+content_margin_bottom = 3.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qyf2t"]
+content_margin_left = 10.0
+content_margin_top = 3.0
+content_margin_right = 10.0
+content_margin_bottom = 3.0
+bg_color = Color(0.28, 0.21, 0.11, 0.6)
+border_width_left = 2
+border_color = Color(1, 0.9098039, 0.6901961, 1)
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j5wxk"]
+content_margin_left = 10.0
+content_margin_top = 3.0
+content_margin_right = 10.0
+content_margin_bottom = 3.0
+bg_color = Color(0.2, 0.15, 0.08, 0.44)
+border_width_left = 2
+border_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_34w4w"]
+content_margin_left = 16.0
+content_margin_top = 14.0
+content_margin_right = 16.0
+content_margin_bottom = 14.0
+bg_color = Color(0.04, 0.05, 0.1, 0.88)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.76862746, 0.6039216, 0.34509805, 0.62)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mayu8"]
+content_margin_left = 12.0
+content_margin_top = 8.0
+content_margin_right = 12.0
+content_margin_bottom = 8.0
+bg_color = Color(0.04, 0.05, 0.09, 0.94)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.76862746, 0.6039216, 0.34509805, 0.45)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_73cc6"]
+content_margin_left = 7.0
+content_margin_top = 2.0
+content_margin_right = 7.0
+content_margin_bottom = 2.0
+bg_color = Color(0.08, 0.11, 0.18, 0.72)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.41568628, 0.3254902, 0.21176471, 0.58)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_whniw"]
+content_margin_left = 7.0
+content_margin_top = 2.0
+content_margin_right = 7.0
+content_margin_bottom = 2.0
+bg_color = Color(0.28, 0.21, 0.11, 0.82)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 0.9098039, 0.6901961, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iv3yk"]
+content_margin_left = 7.0
+content_margin_top = 2.0
+content_margin_right = 7.0
+content_margin_bottom = 2.0
+bg_color = Color(0.2, 0.15, 0.08, 0.7)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vq5ir"]
+content_margin_left = 7.0
+content_margin_top = 2.0
+content_margin_right = 7.0
+content_margin_bottom = 2.0
+bg_color = Color(0.06, 0.08, 0.12, 0.45)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.28, 0.32, 0.4, 0.35)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d4w07"]
+content_margin_left = 8.0
+content_margin_top = 6.0
+content_margin_right = 8.0
+content_margin_bottom = 6.0
+bg_color = Color(0.07, 0.1, 0.16, 0.88)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.76862746, 0.6039216, 0.34509805, 0.38)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[node name="MainMenuUI" type="Control" unique_id=95477701]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_b8bkt")
+
+[node name="TitleScreen" type="Control" parent="." unique_id=1455120124]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="KeyArt" type="TextureRect" parent="TitleScreen" unique_id=1851195347]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_qegi1")
+expand_mode = 1
+
+[node name="LeftVeil" type="TextureRect" parent="TitleScreen" unique_id=1771173365]
+layout_mode = 0
+offset_right = 316.0
+offset_bottom = 360.0
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_1xem4")
+expand_mode = 1
+
+[node name="HeaderBox" type="VBoxContainer" parent="TitleScreen" unique_id=699327202]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 38.0
+offset_right = 294.0
+offset_bottom = 98.0
+theme_override_constants/separation = 3
+
+[node name="TitleRow" type="HBoxContainer" parent="TitleScreen/HeaderBox" unique_id=361716726]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="SoulEmblem" type="TextureRect" parent="TitleScreen/HeaderBox/TitleRow" unique_id=1090831516]
+texture_filter = 1
+custom_minimum_size = Vector2(22, 26)
+layout_mode = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_5cb75")
+stretch_mode = 5
+
+[node name="GameTitle" type="Label" parent="TitleScreen/HeaderBox/TitleRow" unique_id=484367666]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 21
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 3
+text = "KIẾM SĨ TRỞ VỀ"
+
+[node name="AccentRule" type="ColorRect" parent="TitleScreen/HeaderBox" unique_id=535424807]
+custom_minimum_size = Vector2(0, 1)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.76862746, 0.6039216, 0.34509805, 0.72)
+
+[node name="Subtitle" type="Label" parent="TitleScreen/HeaderBox" unique_id=1822898451]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.5882353, 0.7764706, 0.76862746, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "BẢN DEMO 75%  ·  LÀNG VEN THÀNH  ·  ĐỀN CỔ"
+
+[node name="MenuButtons" type="VBoxContainer" parent="TitleScreen" unique_id=2067744073]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 128.0
+offset_right = 256.0
+offset_bottom = 294.0
+theme_override_constants/separation = 6
+
+[node name="BtnContinue" type="Button" parent="TitleScreen/MenuButtons" unique_id=1799909253]
+custom_minimum_size = Vector2(0, 26)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_1cefk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_qyf2t")
+theme_override_styles/hover = SubResource("StyleBoxFlat_j5wxk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_j5wxk")
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 13
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+text = "Khởi hành"
+alignment = 0
+
+[node name="BtnSlots" type="Button" parent="TitleScreen/MenuButtons" unique_id=1901073951]
+custom_minimum_size = Vector2(0, 26)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_1cefk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_qyf2t")
+theme_override_styles/hover = SubResource("StyleBoxFlat_j5wxk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_j5wxk")
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 13
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+text = "Hồ sơ & Chọn chương"
+alignment = 0
+
+[node name="BtnTutorial" type="Button" parent="TitleScreen/MenuButtons" unique_id=1055578542]
+custom_minimum_size = Vector2(0, 26)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_1cefk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_qyf2t")
+theme_override_styles/hover = SubResource("StyleBoxFlat_j5wxk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_j5wxk")
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 13
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+text = "Chỉ dẫn"
+alignment = 0
+
+[node name="BtnOptions" type="Button" parent="TitleScreen/MenuButtons" unique_id=769864130]
+custom_minimum_size = Vector2(0, 26)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_1cefk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_qyf2t")
+theme_override_styles/hover = SubResource("StyleBoxFlat_j5wxk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_j5wxk")
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 13
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+text = "Thiết lập"
+alignment = 0
+
+[node name="BtnQuit" type="Button" parent="TitleScreen/MenuButtons" unique_id=80140853]
+custom_minimum_size = Vector2(0, 26)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_1cefk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_qyf2t")
+theme_override_styles/hover = SubResource("StyleBoxFlat_j5wxk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_j5wxk")
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 13
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+text = "Thoát"
+alignment = 0
+
+[node name="PausePanel" type="Control" parent="." unique_id=881414546]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Backdrop" type="ColorRect" parent="PausePanel" unique_id=1351071887]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.03, 0.06, 0.7)
+
+[node name="CenterCard" type="PanelContainer" parent="PausePanel" unique_id=1466997635]
+layout_mode = 0
+offset_left = 198.0
+offset_top = 40.0
+offset_right = 442.0
+offset_bottom = 320.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_34w4w")
+
+[node name="VBox" type="VBoxContainer" parent="PausePanel/CenterCard" unique_id=1461211797]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="PauseTitle" type="Label" parent="PausePanel/CenterCard/VBox" unique_id=1218362703]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 3
+text = "TẠM DỪNG"
+horizontal_alignment = 1
+
+[node name="RoomSubtitle" type="Label" parent="PausePanel/CenterCard/VBox" unique_id=786390537]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.5882353, 0.78431374, 0.76862746, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "1A  ·  Đường vào làng"
+horizontal_alignment = 1
+
+[node name="Rule" type="ColorRect" parent="PausePanel/CenterCard/VBox" unique_id=416880019]
+custom_minimum_size = Vector2(0, 1)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.76862746, 0.6039216, 0.34509805, 0.48)
+
+[node name="Spacer" type="Control" parent="PausePanel/CenterCard/VBox" unique_id=1301500213]
+custom_minimum_size = Vector2(0, 4)
+layout_mode = 2
+
+[node name="BtnResume" type="Button" parent="PausePanel/CenterCard/VBox" unique_id=561499489]
+custom_minimum_size = Vector2(0, 26)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_1cefk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_qyf2t")
+theme_override_styles/hover = SubResource("StyleBoxFlat_j5wxk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_j5wxk")
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 13
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+text = "Tiếp tục"
+
+[node name="BtnPauseSlots" type="Button" parent="PausePanel/CenterCard/VBox" unique_id=1793177385]
+custom_minimum_size = Vector2(0, 26)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_1cefk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_qyf2t")
+theme_override_styles/hover = SubResource("StyleBoxFlat_j5wxk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_j5wxk")
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 13
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+text = "Hồ sơ lưu"
+
+[node name="BtnPauseTutorial" type="Button" parent="PausePanel/CenterCard/VBox" unique_id=142501034]
+custom_minimum_size = Vector2(0, 26)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_1cefk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_qyf2t")
+theme_override_styles/hover = SubResource("StyleBoxFlat_j5wxk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_j5wxk")
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 13
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+text = "Chỉ dẫn"
+
+[node name="BtnPauseOptions" type="Button" parent="PausePanel/CenterCard/VBox" unique_id=2146325735]
+custom_minimum_size = Vector2(0, 26)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_1cefk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_qyf2t")
+theme_override_styles/hover = SubResource("StyleBoxFlat_j5wxk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_j5wxk")
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 13
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+text = "Thiết lập"
+
+[node name="BtnToTitle" type="Button" parent="PausePanel/CenterCard/VBox" unique_id=1594538143]
+custom_minimum_size = Vector2(0, 26)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_1cefk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_qyf2t")
+theme_override_styles/hover = SubResource("StyleBoxFlat_j5wxk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_j5wxk")
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 13
+theme_override_constants/outline_size = 3
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+text = "Về màn chính"
+
+[node name="OptionsPanel" type="Control" parent="." unique_id=2054876449]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Backdrop" type="ColorRect" parent="OptionsPanel" unique_id=859741377]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.03, 0.06, 0.88)
+
+[node name="ShellFrame" type="PanelContainer" parent="OptionsPanel" unique_id=378962392]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 11.0
+offset_right = 626.0
+offset_bottom = 349.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_mayu8")
+
+[node name="RootVBox" type="VBoxContainer" parent="OptionsPanel/ShellFrame" unique_id=205062005]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="TopBar" type="HBoxContainer" parent="OptionsPanel/ShellFrame/RootVBox" unique_id=951786293]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="HeaderTitle" type="Label" parent="OptionsPanel/ShellFrame/RootVBox/TopBar" unique_id=1141273071]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 3
+text = "THIẾT LẬP"
+
+[node name="BtnBack" type="Button" parent="OptionsPanel/ShellFrame/RootVBox/TopBar" unique_id=244844126]
+custom_minimum_size = Vector2(88, 20)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "ESC  Quay lại"
+
+[node name="TopRule" type="ColorRect" parent="OptionsPanel/ShellFrame/RootVBox" unique_id=108658058]
+custom_minimum_size = Vector2(0, 1)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.76862746, 0.6039216, 0.34509805, 0.35)
+
+[node name="Columns" type="HBoxContainer" parent="OptionsPanel/ShellFrame/RootVBox" unique_id=1458715740]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="DisplayCol" type="VBoxContainer" parent="OptionsPanel/ShellFrame/RootVBox/Columns" unique_id=1408190561]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 5
+
+[node name="DisplayHeading" type="Label" parent="OptionsPanel/ShellFrame/RootVBox/Columns/DisplayCol" unique_id=1445872414]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 3
+text = "HÌNH ẢNH & HIỂN THỊ"
+
+[node name="BtnFullscreen" type="Button" parent="OptionsPanel/ShellFrame/RootVBox/Columns/DisplayCol" unique_id=62152588]
+custom_minimum_size = Vector2(0, 22)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.9372549, 0.8980392, 0.8156863, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Chế độ màn hình:   ‹ Cửa sổ ›"
+alignment = 0
+
+[node name="BtnResolution" type="Button" parent="OptionsPanel/ShellFrame/RootVBox/Columns/DisplayCol" unique_id=710369596]
+custom_minimum_size = Vector2(0, 22)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.9372549, 0.8980392, 0.8156863, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Độ phân giải:   ‹ 1280 × 720 ›"
+alignment = 0
+
+[node name="BtnParticles" type="Button" parent="OptionsPanel/ShellFrame/RootVBox/Columns/DisplayCol" unique_id=9165231]
+custom_minimum_size = Vector2(0, 22)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.9372549, 0.8980392, 0.8156863, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Hạt môi trường:   ‹ Cao ›"
+alignment = 0
+
+[node name="BtnShake" type="Button" parent="OptionsPanel/ShellFrame/RootVBox/Columns/DisplayCol" unique_id=837709238]
+custom_minimum_size = Vector2(0, 22)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.9372549, 0.8980392, 0.8156863, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Rung & Chớp đòn:   ‹ 100% ›"
+alignment = 0
+
+[node name="BtnTouch" type="Button" parent="OptionsPanel/ShellFrame/RootVBox/Columns/DisplayCol" unique_id=1582312429]
+custom_minimum_size = Vector2(0, 22)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.9372549, 0.8980392, 0.8156863, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Joystick / Phím ảo:   ‹ Tắt ›"
+alignment = 0
+
+[node name="AudioDivider" type="ColorRect" parent="OptionsPanel/ShellFrame/RootVBox/Columns/DisplayCol" unique_id=1649620253]
+custom_minimum_size = Vector2(0, 1)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.76862746, 0.6039216, 0.34509805, 0.22)
+
+[node name="AudioHeading" type="Label" parent="OptionsPanel/ShellFrame/RootVBox/Columns/DisplayCol" unique_id=542141081]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 9
+theme_override_colors/font_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 3
+text = "ÂM THANH (BGM & SFX)"
+
+[node name="AudioNote" type="Label" parent="OptionsPanel/ShellFrame/RootVBox/Columns/DisplayCol" unique_id=1882027474]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.49411765, 0.54901963, 0.61960787, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "Đã tạm tách ở Bản Demo 75% (sẽ bật đầy đủ ở bản hoàn chỉnh)."
+autowrap_mode = 3
+
+[node name="MidDivider" type="ColorRect" parent="OptionsPanel/ShellFrame/RootVBox/Columns" unique_id=185716474]
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.76862746, 0.6039216, 0.34509805, 0.26)
+
+[node name="ControlsCol" type="VBoxContainer" parent="OptionsPanel/ShellFrame/RootVBox/Columns" unique_id=72427952]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="ControlsHeaderRow" type="HBoxContainer" parent="OptionsPanel/ShellFrame/RootVBox/Columns/ControlsCol" unique_id=1820870762]
+layout_mode = 2
+
+[node name="ControlsHeading" type="Label" parent="OptionsPanel/ShellFrame/RootVBox/Columns/ControlsCol/ControlsHeaderRow" unique_id=362035341]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 3
+text = "ĐIỀU KHIỂN"
+
+[node name="DeviceLabel" type="Label" parent="OptionsPanel/ShellFrame/RootVBox/Columns/ControlsCol/ControlsHeaderRow" unique_id=388527044]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.4862745, 0.9254902, 0.89411765, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "Thiết bị: KB + CHUỘT"
+horizontal_alignment = 2
+
+[node name="RemapList" type="VBoxContainer" parent="OptionsPanel/ShellFrame/RootVBox/Columns/ControlsCol" unique_id=143722665]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="Remap_attack" type="Button" parent="OptionsPanel/ShellFrame/RootVBox/Columns/ControlsCol/RemapList" unique_id=1204682683]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.9372549, 0.8980392, 0.8156863, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Chém kiếm   —   ..."
+alignment = 0
+
+[node name="Remap_parry" type="Button" parent="OptionsPanel/ShellFrame/RootVBox/Columns/ControlsCol/RemapList" unique_id=1647594897]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.9372549, 0.8980392, 0.8156863, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Đỡ / Phản đòn   —   ..."
+alignment = 0
+
+[node name="Remap_jump" type="Button" parent="OptionsPanel/ShellFrame/RootVBox/Columns/ControlsCol/RemapList" unique_id=1248506009]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.9372549, 0.8980392, 0.8156863, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Nhảy / Nhảy đôi   —   ..."
+alignment = 0
+
+[node name="Remap_dash" type="Button" parent="OptionsPanel/ShellFrame/RootVBox/Columns/ControlsCol/RemapList" unique_id=2102286627]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.9372549, 0.8980392, 0.8156863, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Lướt né   —   ..."
+alignment = 0
+
+[node name="Remap_interact" type="Button" parent="OptionsPanel/ShellFrame/RootVBox/Columns/ControlsCol/RemapList" unique_id=664052751]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.9372549, 0.8980392, 0.8156863, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Phá Ấn   —   ..."
+alignment = 0
+
+[node name="Remap_bow" type="Button" parent="OptionsPanel/ShellFrame/RootVBox/Columns/ControlsCol/RemapList" unique_id=1418148844]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.9372549, 0.8980392, 0.8156863, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Kiếm Khí   —   ..."
+alignment = 0
+
+[node name="Remap_heal" type="Button" parent="OptionsPanel/ShellFrame/RootVBox/Columns/ControlsCol/RemapList" unique_id=571045671]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.9372549, 0.8980392, 0.8156863, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Tụ khí hồi máu   —   ..."
+alignment = 0
+
+[node name="BtnResetKeys" type="Button" parent="OptionsPanel/ShellFrame/RootVBox/Columns/ControlsCol" unique_id=497803824]
+custom_minimum_size = Vector2(0, 21)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "↺  Khôi phục phím & chuột mặc định"
+
+[node name="StatusFooter" type="Label" parent="OptionsPanel/ShellFrame/RootVBox" unique_id=1185930737]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "Click trực tiếp bằng chuột hoặc dùng phím mũi tên / Enter   ·   ESC quay lại"
+horizontal_alignment = 1
+
+[node name="SlotsPanel" type="Control" parent="." unique_id=763280144]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Backdrop" type="ColorRect" parent="SlotsPanel" unique_id=1357249769]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.03, 0.06, 0.88)
+
+[node name="ShellFrame" type="PanelContainer" parent="SlotsPanel" unique_id=267998579]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 11.0
+offset_right = 626.0
+offset_bottom = 349.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_mayu8")
+
+[node name="RootVBox" type="VBoxContainer" parent="SlotsPanel/ShellFrame" unique_id=176709751]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="TopBar" type="HBoxContainer" parent="SlotsPanel/ShellFrame/RootVBox" unique_id=295051347]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="HeaderTitle" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/TopBar" unique_id=1736910758]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 3
+text = "HỒ SƠ LƯU & CHỌN CHƯƠNG"
+
+[node name="BtnFormat" type="Button" parent="SlotsPanel/ShellFrame/RootVBox/TopBar" unique_id=912480088]
+custom_minimum_size = Vector2(158, 20)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.4862745, 0.9254902, 0.89411765, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Định dạng: ‹ JSON + BIN ›"
+
+[node name="BtnBack" type="Button" parent="SlotsPanel/ShellFrame/RootVBox/TopBar" unique_id=1709418301]
+custom_minimum_size = Vector2(88, 20)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "ESC  Quay lại"
+
+[node name="TopRule" type="ColorRect" parent="SlotsPanel/ShellFrame/RootVBox" unique_id=838828882]
+custom_minimum_size = Vector2(0, 1)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.76862746, 0.6039216, 0.34509805, 0.35)
+
+[node name="SlotCards" type="HBoxContainer" parent="SlotsPanel/ShellFrame/RootVBox" unique_id=683372563]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="SlotCard1" type="PanelContainer" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards" unique_id=341734825]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_d4w07")
+
+[node name="VBox" type="VBoxContainer" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard1" unique_id=244422718]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="Header" type="HBoxContainer" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard1/VBox" unique_id=97186247]
+layout_mode = 2
+
+[node name="SlotTitle" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard1/VBox/Header" unique_id=1007791194]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 3
+text = "HỒ SƠ I"
+
+[node name="SlotBadge" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard1/VBox/Header" unique_id=1490846730]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 7
+theme_override_colors/font_color = Color(0.4862745, 0.9254902, 0.89411765, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "Đang dùng"
+horizontal_alignment = 2
+
+[node name="Rule" type="ColorRect" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard1/VBox" unique_id=396094046]
+custom_minimum_size = Vector2(0, 1)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.76862746, 0.6039216, 0.34509805, 0.22)
+
+[node name="SlotChapter" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard1/VBox" unique_id=386008069]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "Chưa có dấu chân"
+
+[node name="SlotLocation" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard1/VBox" unique_id=689143327]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.4, 0.45490196, 0.53333336, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "Bắt đầu từ Lò Lửa Xanh"
+
+[node name="SlotProgress" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard1/VBox" unique_id=1581932011]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+
+[node name="Spacer" type="Control" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard1/VBox" unique_id=1393507750]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ActionsRow" type="HBoxContainer" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard1/VBox" unique_id=863173532]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="BtnLoad" type="Button" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard1/VBox/ActionsRow" unique_id=389867702]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "❖ Tiếp tục"
+
+[node name="BtnNew" type="Button" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard1/VBox/ActionsRow" unique_id=1011004931]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Chơi mới"
+
+[node name="BtnSave" type="Button" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard1/VBox" unique_id=1079866292]
+visible = false
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.4862745, 0.9254902, 0.89411765, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Ghi tiến độ hiện tại"
+
+[node name="SlotCard2" type="PanelContainer" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards" unique_id=1507751796]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_d4w07")
+
+[node name="VBox" type="VBoxContainer" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard2" unique_id=626984046]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="Header" type="HBoxContainer" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard2/VBox" unique_id=1632318232]
+layout_mode = 2
+
+[node name="SlotTitle" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard2/VBox/Header" unique_id=810679145]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 3
+text = "HỒ SƠ II"
+
+[node name="SlotBadge" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard2/VBox/Header" unique_id=52988694]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 7
+theme_override_colors/font_color = Color(0.4862745, 0.9254902, 0.89411765, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 2
+
+[node name="Rule" type="ColorRect" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard2/VBox" unique_id=1076165338]
+custom_minimum_size = Vector2(0, 1)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.76862746, 0.6039216, 0.34509805, 0.22)
+
+[node name="SlotChapter" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard2/VBox" unique_id=105858226]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "Chưa có dấu chân"
+
+[node name="SlotLocation" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard2/VBox" unique_id=1825363468]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.4, 0.45490196, 0.53333336, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "Bắt đầu từ Lò Lửa Xanh"
+
+[node name="SlotProgress" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard2/VBox" unique_id=1594177656]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+
+[node name="Spacer" type="Control" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard2/VBox" unique_id=551046262]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ActionsRow" type="HBoxContainer" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard2/VBox" unique_id=1729299976]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="BtnLoad" type="Button" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard2/VBox/ActionsRow" unique_id=914027467]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "❖ Tiếp tục"
+
+[node name="BtnNew" type="Button" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard2/VBox/ActionsRow" unique_id=347810079]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Chơi mới"
+
+[node name="BtnSave" type="Button" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard2/VBox" unique_id=632141100]
+visible = false
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.4862745, 0.9254902, 0.89411765, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Ghi tiến độ hiện tại"
+
+[node name="SlotCard3" type="PanelContainer" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards" unique_id=852181362]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_d4w07")
+
+[node name="VBox" type="VBoxContainer" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard3" unique_id=221236277]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="Header" type="HBoxContainer" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard3/VBox" unique_id=979786241]
+layout_mode = 2
+
+[node name="SlotTitle" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard3/VBox/Header" unique_id=764278700]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 3
+text = "HỒ SƠ III"
+
+[node name="SlotBadge" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard3/VBox/Header" unique_id=1076381614]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 7
+theme_override_colors/font_color = Color(0.4862745, 0.9254902, 0.89411765, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 2
+
+[node name="Rule" type="ColorRect" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard3/VBox" unique_id=503735620]
+custom_minimum_size = Vector2(0, 1)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.76862746, 0.6039216, 0.34509805, 0.22)
+
+[node name="SlotChapter" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard3/VBox" unique_id=1954009980]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "Chưa có dấu chân"
+
+[node name="SlotLocation" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard3/VBox" unique_id=126043516]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.4, 0.45490196, 0.53333336, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "Bắt đầu từ Lò Lửa Xanh"
+
+[node name="SlotProgress" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard3/VBox" unique_id=182966676]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+
+[node name="Spacer" type="Control" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard3/VBox" unique_id=1775700479]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ActionsRow" type="HBoxContainer" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard3/VBox" unique_id=2116114621]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="BtnLoad" type="Button" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard3/VBox/ActionsRow" unique_id=1766805483]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "❖ Tiếp tục"
+
+[node name="BtnNew" type="Button" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard3/VBox/ActionsRow" unique_id=1057590194]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Chơi mới"
+
+[node name="BtnSave" type="Button" parent="SlotsPanel/ShellFrame/RootVBox/SlotCards/SlotCard3/VBox" unique_id=570714921]
+visible = false
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.4862745, 0.9254902, 0.89411765, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Ghi tiến độ hiện tại"
+
+[node name="ChapterHeading" type="Label" parent="SlotsPanel/ShellFrame/RootVBox" unique_id=1802286456]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 3
+text = "KHỞI HÀNH THEO CHƯƠNG"
+
+[node name="ChapterCards" type="HBoxContainer" parent="SlotsPanel/ShellFrame/RootVBox" unique_id=1274590802]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+
+[node name="ChapterCard1" type="PanelContainer" parent="SlotsPanel/ShellFrame/RootVBox/ChapterCards" unique_id=1774672546]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_d4w07")
+
+[node name="VBox" type="VBoxContainer" parent="SlotsPanel/ShellFrame/RootVBox/ChapterCards/ChapterCard1" unique_id=1854437710]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="ChapterTitle" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/ChapterCards/ChapterCard1/VBox" unique_id=1720926713]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(1, 0.75686276, 0.49019608, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "CHƯƠNG I · LÀNG VEN THÀNH"
+
+[node name="ChapterDesc" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/ChapterCards/ChapterCard1/VBox" unique_id=1786267785]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 7
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "Cầu treo, xưởng rèn, hầm sâu & Đao Phủ"
+autowrap_mode = 3
+
+[node name="BtnChapter" type="Button" parent="SlotsPanel/ShellFrame/RootVBox/ChapterCards/ChapterCard1/VBox" unique_id=357815140]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Vào chương ▸"
+
+[node name="ChapterCard2" type="PanelContainer" parent="SlotsPanel/ShellFrame/RootVBox/ChapterCards" unique_id=1781388925]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_d4w07")
+
+[node name="VBox" type="VBoxContainer" parent="SlotsPanel/ShellFrame/RootVBox/ChapterCards/ChapterCard2" unique_id=1897281884]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="ChapterTitle" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/ChapterCards/ChapterCard2/VBox" unique_id=1267881225]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.50980395, 0.87058824, 0.85882354, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "CHƯƠNG II · ĐỀN CỔ"
+
+[node name="ChapterDesc" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/ChapterCards/ChapterCard2/VBox" unique_id=914547467]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 7
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "Thác trăng, hành lang chuông & Chủ Đền"
+autowrap_mode = 3
+
+[node name="BtnChapter" type="Button" parent="SlotsPanel/ShellFrame/RootVBox/ChapterCards/ChapterCard2/VBox" unique_id=607615051]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "Vào chương ▸"
+
+[node name="ChapterCard3" type="PanelContainer" parent="SlotsPanel/ShellFrame/RootVBox/ChapterCards" unique_id=1545493509]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_d4w07")
+
+[node name="VBox" type="VBoxContainer" parent="SlotsPanel/ShellFrame/RootVBox/ChapterCards/ChapterCard3" unique_id=1075855345]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="ChapterTitle" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/ChapterCards/ChapterCard3/VBox" unique_id=1153218289]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.4392157, 0.49019608, 0.57254905, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "CHƯƠNG III · KINH THÀNH"
+
+[node name="ChapterDesc" type="Label" parent="SlotsPanel/ShellFrame/RootVBox/ChapterCards/ChapterCard3/VBox" unique_id=661045962]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 7
+theme_override_colors/font_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "Đang phát triển — Mở ở bản 100%"
+autowrap_mode = 3
+
+[node name="BtnChapter" type="Button" parent="SlotsPanel/ShellFrame/RootVBox/ChapterCards/ChapterCard3/VBox" unique_id=695724377]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+disabled = true
+text = "Bản đầy đủ"
+
+[node name="StatusFooter" type="Label" parent="SlotsPanel/ShellFrame/RootVBox" unique_id=1526537908]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "Tự động lưu tại Đèn Trấn Hồn hoặc ghi thủ công vào 3 hồ sơ từ màn Tạm dừng"
+horizontal_alignment = 1
+
+[node name="TutorialPanel" type="Control" parent="." unique_id=759702967]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Backdrop" type="ColorRect" parent="TutorialPanel" unique_id=1830383847]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.03, 0.06, 0.88)
+
+[node name="ShellFrame" type="PanelContainer" parent="TutorialPanel" unique_id=1401183382]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 11.0
+offset_right = 626.0
+offset_bottom = 349.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_mayu8")
+
+[node name="RootVBox" type="VBoxContainer" parent="TutorialPanel/ShellFrame" unique_id=1483292565]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="TopBar" type="HBoxContainer" parent="TutorialPanel/ShellFrame/RootVBox" unique_id=1587041134]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="HeaderTitle" type="Label" parent="TutorialPanel/ShellFrame/RootVBox/TopBar" unique_id=1667060652]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 3
+text = "CHỈ DẪN KIẾM THUẬT"
+
+[node name="BtnBack" type="Button" parent="TutorialPanel/ShellFrame/RootVBox/TopBar" unique_id=2082195551]
+custom_minimum_size = Vector2(88, 20)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.8117647, 0.7647059, 0.67058825, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+text = "ESC  Quay lại"
+
+[node name="TopRule" type="ColorRect" parent="TutorialPanel/ShellFrame/RootVBox" unique_id=265172797]
+custom_minimum_size = Vector2(0, 1)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.76862746, 0.6039216, 0.34509805, 0.35)
+
+[node name="GuideGrid" type="GridContainer" parent="TutorialPanel/ShellFrame/RootVBox" unique_id=1588469794]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+columns = 2
+
+[node name="Card1" type="PanelContainer" parent="TutorialPanel/ShellFrame/RootVBox/GuideGrid" unique_id=1504686175]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_d4w07")
+
+[node name="VBox" type="VBoxContainer" parent="TutorialPanel/ShellFrame/RootVBox/GuideGrid/Card1" unique_id=100256124]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Title" type="Label" parent="TutorialPanel/ShellFrame/RootVBox/GuideGrid/Card1/VBox" unique_id=1444554774]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 3
+text = "I · THÂN PHÁP & ĐỊA HÌNH"
+
+[node name="Rule" type="ColorRect" parent="TutorialPanel/ShellFrame/RootVBox/GuideGrid/Card1/VBox" unique_id=2124742167]
+custom_minimum_size = Vector2(0, 1)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.76862746, 0.6039216, 0.34509805, 0.22)
+
+[node name="Body" type="Label" parent="TutorialPanel/ShellFrame/RootVBox/GuideGrid/Card1/VBox" unique_id=1030660077]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.9372549, 0.8980392, 0.8156863, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "A / D :  Chạy trên mặt đất
+Space :  Nhảy & Nhảy đôi trên không
+Tì vách đá + Space :  Bật tường leo giếng tháp
+S + J / Chuột chỉ xuống :  Chém Pogo bật qua đèn xanh"
+autowrap_mode = 3
+
+[node name="Card2" type="PanelContainer" parent="TutorialPanel/ShellFrame/RootVBox/GuideGrid" unique_id=1569895801]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_d4w07")
+
+[node name="VBox" type="VBoxContainer" parent="TutorialPanel/ShellFrame/RootVBox/GuideGrid/Card2" unique_id=745905094]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Title" type="Label" parent="TutorialPanel/ShellFrame/RootVBox/GuideGrid/Card2/VBox" unique_id=1851615929]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 3
+text = "II · KIẾM CHIÊU PHÍM & CHUỘT"
+
+[node name="Rule" type="ColorRect" parent="TutorialPanel/ShellFrame/RootVBox/GuideGrid/Card2/VBox" unique_id=1666394710]
+custom_minimum_size = Vector2(0, 1)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.76862746, 0.6039216, 0.34509805, 0.22)
+
+[node name="Body" type="Label" parent="TutorialPanel/ShellFrame/RootVBox/GuideGrid/Card2/VBox" unique_id=1259331575]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.9372549, 0.8980392, 0.8156863, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "J / Chuột Trái :  Combo 3 nhát theo hướng trỏ chuột
+E :  Đâm Phá Ấn vỡ khiên & mở cổng phong ấn
+S + E trên không :  Trọng Kích phá sàn đá mục
+Q / Chuột Hông :  Kiếm Khí cắt cầu phép & rung chuông"
+autowrap_mode = 3
+
+[node name="Card3" type="PanelContainer" parent="TutorialPanel/ShellFrame/RootVBox/GuideGrid" unique_id=1274354739]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_d4w07")
+
+[node name="VBox" type="VBoxContainer" parent="TutorialPanel/ShellFrame/RootVBox/GuideGrid/Card3" unique_id=253365211]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Title" type="Label" parent="TutorialPanel/ShellFrame/RootVBox/GuideGrid/Card3/VBox" unique_id=1115979326]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 3
+text = "III · HÓA GIẢI (DEFLECT) & LINH LỰC"
+
+[node name="Rule" type="ColorRect" parent="TutorialPanel/ShellFrame/RootVBox/GuideGrid/Card3/VBox" unique_id=1674346201]
+custom_minimum_size = Vector2(0, 1)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.76862746, 0.6039216, 0.34509805, 0.22)
+
+[node name="Body" type="Label" parent="TutorialPanel/ShellFrame/RootVBox/GuideGrid/Card3/VBox" unique_id=359293950]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.9372549, 0.8980392, 0.8156863, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "L / Chuột Phải lúc địch lóe vàng :  Đỡ chuẩn (+20 Linh lực)
+Giữ L rồi thả khi địch sáng đỏ :  Phản Chấn Đỏ
+Địch Vỡ Thế (chấm đỏ) :  Chém Kết Liễu (+25 Linh lực)
+Giữ R :  Tụ 33 Linh lực hồi máu"
+autowrap_mode = 3
+
+[node name="Card4" type="PanelContainer" parent="TutorialPanel/ShellFrame/RootVBox/GuideGrid" unique_id=725777299]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_d4w07")
+
+[node name="VBox" type="VBoxContainer" parent="TutorialPanel/ShellFrame/RootVBox/GuideGrid/Card4" unique_id=2115978137]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Title" type="Label" parent="TutorialPanel/ShellFrame/RootVBox/GuideGrid/Card4/VBox" unique_id=1913144935]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ub220")
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 3
+text = "IV · ĐÈN TRẤN HỒN, BẢN ĐỒ & NGỌC BỘI"
+
+[node name="Rule" type="ColorRect" parent="TutorialPanel/ShellFrame/RootVBox/GuideGrid/Card4/VBox" unique_id=1029356157]
+custom_minimum_size = Vector2(0, 1)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.76862746, 0.6039216, 0.34509805, 0.22)
+
+[node name="Body" type="Label" parent="TutorialPanel/ShellFrame/RootVBox/GuideGrid/Card4/VBox" unique_id=880386564]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.9372549, 0.8980392, 0.8156863, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.02, 0.05, 0.88)
+theme_override_constants/outline_size = 2
+text = "F tại Đèn Trấn Hồn :  Nghỉ hồi phục, lưu & dịch chuyển
+M :  Bản đồ thế giới (Chương I–II)   ·   N :  Minimap góc phải
+K :  Khảm 4 Ngọc Bội & đọc Sổ điều tra
+Hạ Chủ Đền Biến Chất tại Chính điện (2D) để hoàn thành Demo"
+autowrap_mode = 3
+
+[node name="BtnStartPractice" type="Button" parent="TutorialPanel/ShellFrame/RootVBox" unique_id=1942711219]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_73cc6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_whniw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_iv3yk")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vq5ir")
+theme_override_styles/focus = SubResource("StyleBoxFlat_iv3yk")
+theme_override_colors/font_color = Color(0.9647059, 0.84705883, 0.57254905, 1)
+theme_override_colors/font_focus_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9098039, 0.6901961, 1)
+theme_override_colors/font_disabled_color = Color(0.5529412, 0.6039216, 0.6509804, 1)
+theme_override_fonts/font = SubResource("SystemFont_ij111")
+theme_override_font_sizes/font_size = 9
+text = "— ❖   Vào sân tập thực chiến tại Đường vào làng   ❖ —"
