@@ -50,9 +50,13 @@ void fragment() {
 		water = mix(water, col_sparkle.rgb, 0.28);
 	}
 
-	// Soft fade along left/right stone bank margins & bottom riverbed so water never looks like a hard pasted box
+	// Soft fade along stone bank margins & basin floor so shallow water sits seamlessly inside the stone trough
 	float edge_x = min(pxf, surface_size.x - 1.0 - pxf);
-	float alpha_x = smoothstep(0.0, 5.0, edge_x);
-	float alpha_y = 1.0 - smoothstep(0.74, 1.0, depth_t) * 0.25;
-	COLOR = vec4(water, 0.86 * alpha_x * alpha_y);
+	float alpha_x = smoothstep(0.0, 3.0, edge_x);
+	float alpha_y = 1.0 - smoothstep(0.78, 1.0, depth_t) * 0.35;
+	float base_alpha = mix(0.50, 0.70, depth_t);
+	if (py < 1.0) {
+		base_alpha = 0.78;
+	}
+	COLOR = vec4(water, base_alpha * alpha_x * alpha_y);
 }

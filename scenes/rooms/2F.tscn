@@ -2584,8 +2584,8 @@ modulate = Color(0.4392157, 0.5176471, 0.627451, 1)
 z_index = -15
 texture_filter = 2
 material = SubResource("CanvasItemMaterial_qdssb")
-position = Vector2(2162, 258)
-scale = Vector2(0.2244898, 0.6179775)
+position = Vector2(2162, 290)
+scale = Vector2(0.2244898, 0.7977528)
 texture = ExtResource("3_3s16x")
 offset = Vector2(0, -89)
 region_enabled = true
@@ -2814,11 +2814,11 @@ color = Color(0.101960786, 0.08235294, 0.13333334, 1)
 [node name="ClosePlane" type="Node2D" parent="." unique_id=956814176]
 
 [node name="Stone_54" type="Sprite2D" parent="ClosePlane" unique_id=1881924884]
-modulate = Color(0.08627451, 0.13725491, 0.23529412, 0.87058824)
+modulate = Color(0.08627451, 0.13725491, 0.23529412, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(54, 414)
+position = Vector2(54, 426.80328)
 scale = Vector2(0.27868852, 0.27868852)
 texture = ExtResource("7_sf4in")
 offset = Vector2(0, -166.5)
@@ -2829,11 +2829,11 @@ metadata/kind = "stone"
 metadata/span = 136.0
 
 [node name="Stone_358" type="Sprite2D" parent="ClosePlane" unique_id=1816447489]
-modulate = Color(0.08627451, 0.13725491, 0.23529412, 0.87058824)
+modulate = Color(0.08627451, 0.13725491, 0.23529412, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(358, 414)
+position = Vector2(358, 417.25)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("7_sf4in")
 offset = Vector2(0, -166.5)
@@ -2844,11 +2844,11 @@ metadata/kind = "stone"
 metadata/span = 122.0
 
 [node name="Stone_684" type="Sprite2D" parent="ClosePlane" unique_id=966665317]
-modulate = Color(0.08627451, 0.13725491, 0.23529412, 0.87058824)
+modulate = Color(0.08627451, 0.13725491, 0.23529412, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(684, 414)
+position = Vector2(684, 428.16803)
 scale = Vector2(0.28278688, 0.28278688)
 texture = ExtResource("7_sf4in")
 offset = Vector2(0, -166.5)
@@ -2859,11 +2859,11 @@ metadata/kind = "stone"
 metadata/span = 138.0
 
 [node name="Stone_948" type="Sprite2D" parent="ClosePlane" unique_id=1516545381]
-modulate = Color(0.08627451, 0.13725491, 0.23529412, 0.87058824)
+modulate = Color(0.08627451, 0.13725491, 0.23529412, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(948, 414)
+position = Vector2(948, 430.89755)
 scale = Vector2(0.29098362, 0.29098362)
 texture = ExtResource("7_sf4in")
 offset = Vector2(0, -166.5)
@@ -2874,11 +2874,11 @@ metadata/kind = "stone"
 metadata/span = 142.0
 
 [node name="Stone_1277" type="Sprite2D" parent="ClosePlane" unique_id=2092347218]
-modulate = Color(0.08627451, 0.13725491, 0.23529412, 0.87058824)
+modulate = Color(0.08627451, 0.13725491, 0.23529412, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(1277, 414)
+position = Vector2(1277, 428.16803)
 scale = Vector2(0.28278688, 0.28278688)
 texture = ExtResource("7_sf4in")
 offset = Vector2(0, -166.5)
@@ -2889,11 +2889,11 @@ metadata/kind = "stone"
 metadata/span = 138.0
 
 [node name="Stone_1573" type="Sprite2D" parent="ClosePlane" unique_id=796315964]
-modulate = Color(0.08627451, 0.13725491, 0.23529412, 0.87058824)
+modulate = Color(0.08627451, 0.13725491, 0.23529412, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(1573, 414)
+position = Vector2(1573, 426.80328)
 scale = Vector2(0.27868852, 0.27868852)
 texture = ExtResource("7_sf4in")
 offset = Vector2(0, -166.5)
@@ -2904,11 +2904,11 @@ metadata/kind = "stone"
 metadata/span = 136.0
 
 [node name="Stone_1920" type="Sprite2D" parent="ClosePlane" unique_id=649130012]
-modulate = Color(0.08627451, 0.13725491, 0.23529412, 0.87058824)
+modulate = Color(0.08627451, 0.13725491, 0.23529412, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(1920, 414)
+position = Vector2(1920, 430.89755)
 scale = Vector2(0.29098362, 0.29098362)
 texture = ExtResource("7_sf4in")
 offset = Vector2(0, -166.5)

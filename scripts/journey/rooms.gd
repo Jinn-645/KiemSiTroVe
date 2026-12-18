@@ -107,7 +107,7 @@ const CHAPTER := {
 			["lamp",156,38],["prisoner_crates",528,52,289],["prisoner_wagon",648,76,289],["prisoner_crates",856,52,305],["prisoner_crates",1092,52,305],["lantern",740,22,202],["lantern",980,22,202],["lantern",620,22,20],["lantern",1040,22,20],
 			["prisoner_wagon",1640,76,321],["prisoner_crates",1832,52,321],["lantern",1584,22,232],["lantern",1760,22,128],["lamp",2096,38,305]
 		],
-		"foes":[["goblin",384,288],["eye",808,106],["goblin",1664,320],["spore",2064,304],["elite_goblin",1800,72],["blade_duelist",1584,184]],
+		"foes":[["goblin",436,288],["eye",808,106],["goblin",1664,320],["spore",2064,304],["elite_goblin",1800,72],["blade_duelist",1584,184]],
 		"gift":[1088,144,"life"],
 		"note":[1156,304,"Xe thứ ba trong tuần. Ghi tên xong phải đốt sổ trước khi trời sáng, lệnh trên bảo vậy. Tôi giữ lại một trang."]
 	},

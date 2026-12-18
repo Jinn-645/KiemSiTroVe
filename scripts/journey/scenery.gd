@@ -469,6 +469,7 @@ func _background(cfg: Dictionary,id: String) -> void:
 # overlap the tile floor. The middle stays shallow enough to wade across on foot.
 const Masonry=preload("res://scripts/journey/masonry.gd")
 var paths:Array=[]
+var water_rects:Array[Rect2]=[]
 var bed_crystals:Array[Sprite2D]=[]
 
 func walkway(start:Vector2,finish:Vector2,kind:String="ledge",one_way:=true):
@@ -518,17 +519,78 @@ func terrain_stair(start:Vector2,finish:Vector2,_style:String="stone",_solid_emb
 		_ramp_body(a,b,true)
 	paths.append([a,b,null])
 
-func _bank(l:float,r:float):
-	var ly:=float(Rooms.floor_y(room_id,l-16.0))
-	var ry:=float(Rooms.floor_y(room_id,r+16.0))
-	var bed:=float(Rooms.floor_y(room_id,(l+r)*0.5))
-	var dx:=minf(80.0,(r-l)*0.5)
-	var mid_l:=minf(bed,ly+minf(40.0,(dx-14.0)*0.65))
-	var mid_r:=minf(bed,ry+minf(40.0,(dx-14.0)*0.65))
-	walkway(Vector2(l-7,ly),Vector2(l+15,ly-2))
-	walkway(Vector2(l+15,ly-2),Vector2(l+dx,mid_l))
-	walkway(Vector2(r-dx,mid_r),Vector2(r-15,ry-2))
-	walkway(Vector2(r-15,ry-2),Vector2(r+7,ry))
+func _build_water_pool(pool: Array, water_style: String) -> void:
+	var l: float = float(pool[0])
+	var r: float = float(pool[1])
+	var bed_y: float = float(pool[2]) if pool.size() > 2 else 328.0
+	var ly: float = float(Rooms.floor_y(room_id, l - 16.0))
+	var ry: float = float(Rooms.floor_y(room_id, r + 16.0))
+
+	# Measure exact stone step geometry from baked StairsTiles so collision & water align 1:1 with visible masonry!
+	var basin_y: float = bed_y
+	var flat_l: float = l + 32.0
+	var flat_r: float = r - 32.0
+	var step_cols: Array = []
+	var stairs_tl: TileMapLayer = null
+	if is_instance_valid(room_scene):
+		stairs_tl = room_scene.get_node_or_null("Terrain/StairsTiles") as TileMapLayer
+	if stairs_tl != null and room_id != "1B":
+		var ts: int = stairs_tl.tile_set.tile_size.x
+		var max_step_y := -1
+		for cx in range(int(l / float(ts)), int(r / float(ts))):
+			var top_y := 9999
+			for cy in range(32, 46):
+				if stairs_tl.get_cell_source_id(Vector2i(cx, cy)) != -1:
+					top_y = cy * ts
+					break
+			if top_y < 9999:
+				step_cols.append([float(cx * ts), float(top_y)])
+				if top_y > max_step_y:
+					max_step_y = top_y
+		if max_step_y >= int(minf(ly, ry)) + 8:
+			basin_y = float(max_step_y)
+			var first_bot := -1.0
+			var last_bot := -1.0
+			for sc in step_cols:
+				if float(sc[1]) >= basin_y - 1.0:
+					if first_bot < 0.0:
+						first_bot = float(sc[0])
+					last_bot = float(sc[0]) + float(ts)
+			if first_bot >= 0.0 and last_bot > first_bot:
+				flat_l = first_bot
+				flat_r = last_bot
+
+	# Build crisp walkable step ramps matching the exact stone steps down to the real basin floor (zero mid-water floating!).
+	if room_id != "1B":
+		walkway(Vector2(l - 4.0, ly), Vector2(flat_l, basin_y))
+		if basin_y < bed_y - 2.0:
+			walkway(Vector2(flat_l - 2.0, basin_y), Vector2(flat_r + 2.0, basin_y))
+		walkway(Vector2(flat_r, basin_y), Vector2(r + 4.0, ry))
+
+	# Shallow water contained strictly inside the stone trough (stops flush at basin_y — never bleeds through solid stone below!).
+	var depth: float = 11.0 if (basin_y - minf(ly, ry)) <= 26.0 else (16.0 if room_id != "1B" else 20.0)
+	var water_top: float = basin_y - depth
+	var water_bot: float = basin_y + 1.0
+	var wx0: float = l
+	var wx1: float = r
+	if not step_cols.is_empty():
+		var ts_w: float = float(stairs_tl.tile_set.tile_size.x)
+		var first_wet := -1.0
+		var last_wet := -1.0
+		for sc in step_cols:
+			if float(sc[1]) > water_top:
+				if first_wet < 0.0:
+					first_wet = float(sc[0])
+				last_wet = float(sc[0]) + ts_w
+		if first_wet >= 0.0 and last_wet > first_wet:
+			wx0 = maxf(l, first_wet - 7.0)
+			wx1 = minf(r, last_wet + 7.0)
+
+	var wrect := Rect2(wx0, water_top, maxf(16.0, wx1 - wx0), maxf(8.0, water_bot - water_top))
+	water_rects.append(wrect)
+	var water := WaterPool.new()
+	water.setup(wrect.position, wrect.size, water_style)
+	add_child(water)
 
 func _trim_solids(cfg:Dictionary):
 	for b in cfg.get("solids",[]):
@@ -735,10 +797,7 @@ func build(id: String, cfg: Dictionary) -> void:
 				idx+=1
 			_spawn_abyss_mist_and_embers(float(pool[0]), float(edge), float(bed_y))
 		else:
-			if id!="1B":_bank(pool[0],edge)
-			var water := WaterPool.new()
-			water.setup(Vector2(pool[0],bed_y-22),Vector2(pool[1]-pool[0],54),water_style)
-			add_child(water)
+			_build_water_pool(pool, water_style)
 	add_child(dressing)
 	dressing.build(self,id,cfg)
 	for p in cfg.ports: dressing.entrance(p)

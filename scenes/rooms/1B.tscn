@@ -20,7 +20,6 @@
 [ext_resource type="Texture2D" path="res://assets/props/oak_knee_brace.png" id="13_hrjau"]
 [ext_resource type="Texture2D" path="res://assets/props/timber_wall_panel.png" id="15_0icdr"]
 [ext_resource type="Texture2D" path="res://assets/props/wooden_doorframe.png" id="16_7qkas"]
-[ext_resource type="Texture2D" path="res://assets/props/timber_stair_stringer.png" id="17_rlkgm"]
 [ext_resource type="Texture2D" path="res://assets/props/pitched_tile_roof.png" id="18_1rufs"]
 [ext_resource type="Texture2D" path="res://assets/props/gothic_battlement_parapet.png" id="19_1d4pw"]
 [ext_resource type="Script" path="res://scripts/journey/editor_marker.gd" id="24_rlkgm"]
@@ -810,7 +809,7 @@ modulate = Color(0.9411765, 0.8862745, 0.8392157, 1)
 z_index = -16
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(896, 262)
+position = Vector2(896, 256)
 texture = ExtResource("10_yi1pg")
 offset = Vector2(0, -6)
 region_enabled = true
@@ -824,7 +823,7 @@ modulate = Color(0.9411765, 0.8862745, 0.8392157, 1)
 z_index = -16
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(945, 262)
+position = Vector2(945, 256)
 texture = ExtResource("10_yi1pg")
 offset = Vector2(0, -6)
 flip_h = true
@@ -895,7 +894,7 @@ modulate = Color(0.9411765, 0.8862745, 0.8392157, 1)
 z_index = -16
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(1036, 218)
+position = Vector2(1036, 212)
 texture = ExtResource("10_yi1pg")
 offset = Vector2(0, -6)
 region_enabled = true
@@ -909,7 +908,7 @@ modulate = Color(0.9411765, 0.8862745, 0.8392157, 1)
 z_index = -16
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(1093, 218)
+position = Vector2(1093, 212)
 texture = ExtResource("10_yi1pg")
 offset = Vector2(0, -6)
 flip_h = true
@@ -966,7 +965,7 @@ modulate = Color(0.9411765, 0.8862745, 0.8392157, 1)
 z_index = -14
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(1114, 229)
+position = Vector2(1084, 290)
 texture = ExtResource("11_4tr3j")
 offset = Vector2(0, -8)
 region_enabled = true
@@ -980,11 +979,11 @@ modulate = Color(0.9411765, 0.8862745, 0.8392157, 1)
 z_index = -15
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(1114, 215)
+position = Vector2(1084, 276)
 texture = ExtResource("12_4tiq8")
-offset = Vector2(0, -4)
+offset = Vector2(0, -33.5)
 region_enabled = true
-region_rect = Rect2(0, 0, 20, 8)
+region_rect = Rect2(0, 0, 20, 67)
 region_filter_clip_enabled = true
 metadata/kind = "oak_post_shaft"
 metadata/span = 20.0
@@ -1023,7 +1022,7 @@ modulate = Color(0.9411765, 0.8862745, 0.8392157, 1)
 z_index = -16
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(1360, 242)
+position = Vector2(1360, 236)
 texture = ExtResource("10_yi1pg")
 offset = Vector2(0, -6)
 region_enabled = true
@@ -1037,7 +1036,7 @@ modulate = Color(0.9411765, 0.8862745, 0.8392157, 1)
 z_index = -16
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(1409, 242)
+position = Vector2(1409, 236)
 texture = ExtResource("10_yi1pg")
 offset = Vector2(0, -6)
 flip_h = true
@@ -1137,7 +1136,7 @@ modulate = Color(0.9411765, 0.8862745, 0.8392157, 1)
 z_index = -16
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(2093, 210)
+position = Vector2(2093, 204)
 texture = ExtResource("10_yi1pg")
 offset = Vector2(0, -6)
 region_enabled = true
@@ -1151,7 +1150,7 @@ modulate = Color(0.9411765, 0.8862745, 0.8392157, 1)
 z_index = -16
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(2137, 210)
+position = Vector2(2137, 204)
 texture = ExtResource("10_yi1pg")
 offset = Vector2(0, -6)
 flip_h = true
@@ -1166,7 +1165,7 @@ modulate = Color(0.9411765, 0.8862745, 0.8392157, 1)
 z_index = -16
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(2180, 210)
+position = Vector2(2180, 204)
 texture = ExtResource("10_yi1pg")
 offset = Vector2(0, -6)
 region_enabled = true
@@ -1338,8 +1337,8 @@ modulate = Color(0.5411765, 0.4627451, 0.42352942, 1)
 z_index = -18
 texture_filter = 2
 material = SubResource("CanvasItemMaterial_qdssb")
-position = Vector2(1720, 312)
-scale = Vector2(1.0704225, 0.74131274)
+position = Vector2(1720, 334)
+scale = Vector2(1.0704225, 0.82625484)
 texture = ExtResource("3_5fvn4")
 offset = Vector2(0, -129.5)
 region_enabled = true
@@ -1354,8 +1353,8 @@ modulate = Color(0.5411765, 0.4627451, 0.42352942, 1)
 z_index = -18
 texture_filter = 2
 material = SubResource("CanvasItemMaterial_qdssb")
-position = Vector2(1904, 312)
-scale = Vector2(1.0704225, 0.74131274)
+position = Vector2(1904, 334)
+scale = Vector2(1.0704225, 0.82625484)
 texture = ExtResource("3_5fvn4")
 offset = Vector2(0, -129.5)
 region_enabled = true
@@ -2448,72 +2447,6 @@ metadata/kind = "wooden_doorframe"
 metadata/span = 48.0
 metadata/ns_exp = true
 
-[node name="Exp_StairStringer_83" type="Sprite2D" parent="Supports" unique_id=579656383]
-modulate = Color(0.8862745, 0.8156863, 0.7529412, 1)
-z_index = -14
-texture_filter = 1
-material = SubResource("CanvasItemMaterial_qdssb")
-position = Vector2(2864, 274)
-scale = Vector2(1.375, 1.375)
-texture = ExtResource("17_rlkgm")
-offset = Vector2(0, -24)
-region_enabled = true
-region_rect = Rect2(0, 0, 64, 48)
-region_filter_clip_enabled = true
-metadata/kind = "stair_stringer"
-metadata/span = 88.0
-metadata/ns_exp = true
-
-[node name="Exp_StairStringer_84" type="Sprite2D" parent="Supports" unique_id=900867639]
-modulate = Color(0.8862745, 0.8156863, 0.7529412, 1)
-z_index = -14
-texture_filter = 1
-material = SubResource("CanvasItemMaterial_qdssb")
-position = Vector2(2888, 218)
-scale = Vector2(1.1875, 1.5416666)
-texture = ExtResource("17_rlkgm")
-offset = Vector2(0, -24)
-flip_h = true
-region_enabled = true
-region_rect = Rect2(0, 0, 64, 48)
-region_filter_clip_enabled = true
-metadata/kind = "stair_stringer"
-metadata/span = 76.0
-metadata/ns_exp = true
-
-[node name="Exp_StairStringer_85" type="Sprite2D" parent="Supports" unique_id=1544977625]
-modulate = Color(0.8862745, 0.8156863, 0.7529412, 1)
-z_index = -14
-texture_filter = 1
-material = SubResource("CanvasItemMaterial_qdssb")
-position = Vector2(3272, 154)
-scale = Vector2(1.25, 1.2083334)
-texture = ExtResource("17_rlkgm")
-offset = Vector2(0, -24)
-region_enabled = true
-region_rect = Rect2(0, 0, 64, 48)
-region_filter_clip_enabled = true
-metadata/kind = "stair_stringer"
-metadata/span = 80.0
-metadata/ns_exp = true
-
-[node name="Exp_StairStringer_86" type="Sprite2D" parent="Supports" unique_id=843949078]
-modulate = Color(0.8862745, 0.8156863, 0.7529412, 1)
-z_index = -14
-texture_filter = 1
-material = SubResource("CanvasItemMaterial_qdssb")
-position = Vector2(3288, 106)
-scale = Vector2(1.1875, 1.2083334)
-texture = ExtResource("17_rlkgm")
-offset = Vector2(0, -24)
-flip_h = true
-region_enabled = true
-region_rect = Rect2(0, 0, 64, 48)
-region_filter_clip_enabled = true
-metadata/kind = "stair_stringer"
-metadata/span = 76.0
-metadata/ns_exp = true
-
 [node name="Exp_OakPostPlinth_87" type="Sprite2D" parent="Supports" unique_id=1845213330]
 modulate = Color(0.89411765, 0.8235294, 0.76862746, 1)
 z_index = -14
@@ -2963,11 +2896,11 @@ metadata/kind = "branch"
 metadata/span = 218.0
 
 [node name="Fern_-19" type="Sprite2D" parent="ClosePlane" unique_id=1166502459]
-modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.9019608)
+modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(-19, 414)
+position = Vector2(-19, 469.85)
 scale = Vector2(0.39722222, 0.39722222)
 texture = ExtResource("11_0icdr")
 offset = Vector2(0, -171)
@@ -2978,11 +2911,11 @@ metadata/kind = "fern"
 metadata/span = 143.0
 
 [node name="Fern_306" type="Sprite2D" parent="ClosePlane" unique_id=163781322]
-modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.9019608)
+modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(306, 414)
+position = Vector2(306, 453.7)
 scale = Vector2(0.35, 0.35)
 texture = ExtResource("11_0icdr")
 offset = Vector2(0, -171)
@@ -2993,11 +2926,11 @@ metadata/kind = "fern"
 metadata/span = 126.0
 
 [node name="Fern_655" type="Sprite2D" parent="ClosePlane" unique_id=129372575]
-modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.9019608)
+modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(655, 414)
+position = Vector2(655, 440.4)
 scale = Vector2(0.31111112, 0.31111112)
 texture = ExtResource("11_0icdr")
 offset = Vector2(0, -171)
@@ -3008,11 +2941,11 @@ metadata/kind = "fern"
 metadata/span = 112.0
 
 [node name="Fern_913" type="Sprite2D" parent="ClosePlane" unique_id=2098240382]
-modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.9019608)
+modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(913, 414)
+position = Vector2(913, 438.5)
 scale = Vector2(0.30555555, 0.30555555)
 texture = ExtResource("11_0icdr")
 offset = Vector2(0, -171)
@@ -3023,11 +2956,11 @@ metadata/kind = "fern"
 metadata/span = 110.0
 
 [node name="Fern_1246" type="Sprite2D" parent="ClosePlane" unique_id=1320214612]
-modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.9019608)
+modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(1246, 414)
+position = Vector2(1246, 457.5)
 scale = Vector2(0.3611111, 0.3611111)
 texture = ExtResource("11_0icdr")
 offset = Vector2(0, -171)
@@ -3038,11 +2971,11 @@ metadata/kind = "fern"
 metadata/span = 130.0
 
 [node name="Fern_1553" type="Sprite2D" parent="ClosePlane" unique_id=1285711689]
-modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.9019608)
+modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(1553, 414)
+position = Vector2(1553, 445.15)
 scale = Vector2(0.325, 0.325)
 texture = ExtResource("11_0icdr")
 offset = Vector2(0, -171)
@@ -3053,11 +2986,11 @@ metadata/kind = "fern"
 metadata/span = 117.0
 
 [node name="Fern_2500" type="Sprite2D" parent="ClosePlane" unique_id=1610366571]
-modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.9019608)
+modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(2500, 414)
+position = Vector2(2500, 458.45)
 scale = Vector2(0.3638889, 0.3638889)
 texture = ExtResource("11_0icdr")
 offset = Vector2(0, -171)
@@ -3068,11 +3001,11 @@ metadata/kind = "fern"
 metadata/span = 131.0
 
 [node name="Fern_2774" type="Sprite2D" parent="ClosePlane" unique_id=460042311]
-modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.9019608)
+modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(2774, 414)
+position = Vector2(2774, 462.25)
 scale = Vector2(0.375, 0.375)
 texture = ExtResource("11_0icdr")
 offset = Vector2(0, -171)

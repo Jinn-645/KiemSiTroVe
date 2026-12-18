@@ -22,6 +22,7 @@ var air_panel:ColorRect
 var core_sparks_3e:CPUParticles2D
 var actor:YiPlayer
 var sun:Color
+var _wade_splash_cd := 0.0
 
 func panel(holder:Node,rect:Rect2,z:int,shader:Shader)->ColorRect:
 	var n:=ColorRect.new()
@@ -306,11 +307,45 @@ func entrance(p:Array):
 	var light=glow(x,y-19,44,Color("ffc06a62"),-3,open)
 	marks.append([x,y,light])
 
-func _process(_delta):
+func _process(delta):
 	if not is_instance_valid(actor):return
 	var feet:=actor.position
+	var in_water := false
+	var surf_y := feet.y
+	if stage != null and "water_rects" in stage:
+		for wr in stage.water_rects:
+			var r: Rect2 = wr
+			if feet.x >= r.position.x and feet.x <= r.end.x and feet.y >= r.position.y + 2.0 and feet.y <= r.end.y + 6.0:
+				in_water = true
+				surf_y = r.position.y
+				break
 	shadow.position=feet
-	shadow.visible=actor.is_on_floor()
+	shadow.visible=actor.is_on_floor() and not in_water
+	if in_water and actor.is_on_floor() and absf(actor.velocity.x) > 15.0:
+		_wade_splash_cd -= delta
+		if _wade_splash_cd <= 0.0:
+			_wade_splash_cd = 0.16
+			var drop := CPUParticles2D.new()
+			drop.material = stage.art
+			drop.position = Vector2(feet.x, surf_y + 1.0)
+			drop.one_shot = true
+			drop.explosiveness = 0.92
+			drop.amount = 6
+			drop.lifetime = 0.34
+			drop.direction = Vector2(-signf(actor.velocity.x) * 0.4, -1.0).normalized()
+			drop.spread = 38.0
+			drop.initial_velocity_min = 18.0
+			drop.initial_velocity_max = 42.0
+			drop.gravity = Vector2(0.0, 165.0)
+			drop.scale_amount_min = 1.0
+			drop.scale_amount_max = 1.8
+			drop.color = Color("cde8eecc")
+			drop.z_index = 2
+			add_child(drop)
+			drop.emitting = true
+			get_tree().create_timer(0.45).timeout.connect(func(): if is_instance_valid(drop): drop.queue_free())
+	else:
+		_wade_splash_cd = 0.0
 	hero_light.position=feet-Vector2(58,76)
 	for marker in marks:
 		var near:float=feet.distance_to(Vector2(marker[0],marker[1]))

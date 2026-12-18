@@ -2508,11 +2508,11 @@ color = Color(0.101960786, 0.08235294, 0.13333334, 1)
 [node name="ClosePlane" type="Node2D" parent="." unique_id=1181628944]
 
 [node name="Fern_-25" type="Sprite2D" parent="ClosePlane" unique_id=437370335]
-modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.9019608)
+modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(-25, 414)
+position = Vector2(-25, 440.4)
 scale = Vector2(0.31111112, 0.31111112)
 texture = ExtResource("8_ngm47")
 offset = Vector2(0, -171)
@@ -2523,11 +2523,11 @@ metadata/kind = "fern"
 metadata/span = 112.0
 
 [node name="Fern_321" type="Sprite2D" parent="ClosePlane" unique_id=1625474341]
-modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.9019608)
+modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(321, 414)
+position = Vector2(321, 464.15)
 scale = Vector2(0.38055557, 0.38055557)
 texture = ExtResource("8_ngm47")
 offset = Vector2(0, -171)
@@ -2538,11 +2538,11 @@ metadata/kind = "fern"
 metadata/span = 137.0
 
 [node name="Fern_661" type="Sprite2D" parent="ClosePlane" unique_id=870495516]
-modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.9019608)
+modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(661, 414)
+position = Vector2(661, 462.25)
 scale = Vector2(0.375, 0.375)
 texture = ExtResource("8_ngm47")
 offset = Vector2(0, -171)
@@ -2553,11 +2553,11 @@ metadata/kind = "fern"
 metadata/span = 135.0
 
 [node name="Fern_925" type="Sprite2D" parent="ClosePlane" unique_id=1724049910]
-modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.9019608)
+modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(925, 414)
+position = Vector2(925, 437.55)
 scale = Vector2(0.30277777, 0.30277777)
 texture = ExtResource("8_ngm47")
 offset = Vector2(0, -171)
@@ -2568,11 +2568,11 @@ metadata/kind = "fern"
 metadata/span = 109.0
 
 [node name="Fern_1293" type="Sprite2D" parent="ClosePlane" unique_id=906888611]
-modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.9019608)
+modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(1293, 414)
+position = Vector2(1293, 440.4)
 scale = Vector2(0.31111112, 0.31111112)
 texture = ExtResource("8_ngm47")
 offset = Vector2(0, -171)
@@ -2583,11 +2583,11 @@ metadata/kind = "fern"
 metadata/span = 112.0
 
 [node name="Fern_1537" type="Sprite2D" parent="ClosePlane" unique_id=214430559]
-modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.9019608)
+modulate = Color(0.14509805, 0.08627451, 0.17254902, 0.72)
 z_index = 22
 texture_filter = 1
 material = SubResource("CanvasItemMaterial_akbrb")
-position = Vector2(1537, 414)
+position = Vector2(1537, 460.35)
 scale = Vector2(0.36944443, 0.36944443)
 texture = ExtResource("8_ngm47")
 offset = Vector2(0, -171)
